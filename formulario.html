@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pagina</title>
+    <link rel="stylesheet" href="css2.css">
+    <link rel="shortcut icon" href="/imagenes/favicon.ico" type="image/x-icon">
+</head>
+
+<body>
+    <style type="text/css">
+        a:link,
+        a:visited,
+        a:active {
+            text-decoration: none;
+        }
+    </style>
+    <header>
+        <strong><img id="logo" src="/imagenes/pngegg (1).png"> CIENCIA FICCION</strong>
+        <div id="menu">
+            <nav id="buttons">
+                <ul>
+                    <li><a href="/pagina.html" title="">inicio</a></li>
+                    <li><a href="/nosotros.html" title="">Nosotros</a></li>
+                    <li><a href="/formulario.html" title="">Juego</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="contenido">
+        <article id="derecha">
+            <h3>ALGO MAS DE HISTORIA...</h3>
+            <p id="info2">
+                <video id="video1" width="440" height="260" controls autoplay>
+                    <source src="/videos/LA CIENCIA FICCIÓN (Características, clasificaciones y ejemplos).mp4"
+                        type="video/mp4">
+                </video>
+            </p>
+            <p id="logro">Felicidades!! tu progreso fue....<meter id="progreso" min="0" max="100" value="0" low="49"
+                    high="50" optimum="100">
+            </p>
+            <p id="niveles">
+                <a id="nivel1" class="oculto" href="/nivel1.html">Ver mi nivel</a>
+                <a id="nivel2" class="oculto" href="/nivel2.html">Ver mi nivel</a>
+                <a id="nivel3" class="oculto" href="/nivel3.html">Ver mi nivel</a>
+                <a id="nivel4" class="oculto" href="/nivel4.html">Ver mi nivel</a>
+            </p>
+        </article>
+
+        <article id="izquierda">
+            <form action="#" method="post">
+                <fieldset>
+                    <legend>MINIJUEGO</legend>
+                    <div class="contenedor">
+                        <section id="pregunta1" class="oculto">
+                            <h2>¿Que es la ciencia ficcion?</h2>
+                            <label>
+                                <input type="radio" value="1" name="pregunta1" onclick="respuesta(0, this)"> Género
+                                narrativo que sitúa la acción en unas coordenadas espacio-temporales imaginarias y
+                                diferentes a las nuestras.
+                            </label>
+                            <label>
+                                <input type="radio" value="2" name="pregunta1" onclick="respuesta(0, this)"> Rama del
+                                saber humano constituida por el conjunto de conocimientos objetivos y verificables.
+                            </label>
+                            <label>
+                                <input type="radio" value="3" name="pregunta1" onclick="respuesta(0, this)"> Es un
+                                subgénero caracterizado por conceder una especial relevancia a los detalles científicos
+                                o técnicos en la narración.
+                            </label>
+                        </section>
+
+                        <section id="pregunta2"class="oculto">
+                            <h2>¿Cual es el autor mas famoso de la ciencia ficcion?</h2>
+                            <label>
+                                <input type="radio" value="1" name="pregunta2" onclick="respuesta(1, this)"> H.G. Wells
+                            </label>
+                            <label>
+                                <input type="radio" value="2" name="pregunta2" onclick="respuesta(1, this)"> Isaac
+                                Asimov
+                            </label>
+                            <label>
+                                <input type="radio" value="3" name="pregunta2" onclick="respuesta(1, this)"> Julio Verne
+                            </label>
+                        </section>
+
+                        <section id="pregunta3" class="oculto">
+                            <h2>¿Quien invento el termino "ciencia ficcion"?</h2>
+                            <label>
+                                <input type="radio" value="1" name="pregunta3" onclick="respuesta(2, this)"> H.P.
+                                Lovecraft
+                            </label>
+                            <label>
+                                <input type="radio" value="2" name="pregunta3" onclick="respuesta(2, this)"> Robert A.
+                                Heinlein
+                            </label>
+                            <label>
+                                <input type="radio" value="3" name="pregunta3" onclick="respuesta(2, this)"> Hugo
+                                Gernsback
+                            </label>
+                        </section>
+
+                        <section id="pregunta4" class="oculto">
+                            <h2>¿La ciencia ficcion es una ciencia real?</h2>
+                            <label>
+                                <input type="radio" value="1" name="pregunta4" onclick="respuesta(3, this)"> Si
+                            </label>
+                            <label>
+                                <input type="radio" value="2" name="pregunta4" onclick="respuesta(3, this)"> No
+                            </label>
+                        </section>
+
+                        <section id="pregunta5" class="oculto">
+                            <h2>¿En qué obra de ciencia ficción se explora el universo ficticio llamado "Middle Earth"?</h2>
+                            <label>
+                                <input type="radio" value="1" name="pregunta5" onclick="respuesta(4, this)">Star Wars
+                            </label>
+                            <label>
+                                <input type="radio" value="2" name="pregunta5" onclick="respuesta(4, this)">The Lord of the Rings
+                            </label>
+                        </section>
+
+                        <section id="pregunta6" class="oculto">
+                            <h2>¿Cuál es una de las principales paradojas asociadas con los viajes en el tiempo?</h2>
+                            <label>
+                                <input type="radio" value="1" name="pregunta6" onclick="respuesta(5, this)"> La paradoja de la simultaneidad
+                            </label>
+                            <label>
+                                <input type="radio" value="2" name="pregunta6" onclick="respuesta(5, this)"> La paradoja del abuelo
+                            </label>
+                        </section>
+
+                        <section id="pregunta7" class="oculto">
+                            <h2>En la película "Blade Runner", ¿qué término se utiliza para describir a los androides humanoides indistinguibles de los humanos?</h2>
+                            <label>
+                                <input type="radio" value="1" name="pregunta7" onclick="respuesta(6, this)"> Cyclons
+                            </label>
+                            <label>
+                                <input type="radio" value="2" name="pregunta7" onclick="respuesta(6, this)"> Replicantes
+                            </label>
+                        </section>
+
+                        <section id="pregunta8" class="oculto">
+                            <h2>¿Qué autor escribió la novela distópica "1984"?</h2>
+                            <label>
+                                <input type="radio" value="1" name="pregunta8" onclick="respuesta(7, this)"> Aldous Huxley
+                            </label>
+                            <label>
+                                <input type="radio" value="2" name="pregunta8" onclick="respuesta(7, this)"> George Orwell
+                            </label>
+                        </section>
+                    </div>
+                    <p>
+                        <a id="boton2" class="visible" href="#" onclick="corregir()">
+                            <font color="white">ENVIAR RESPUESTAS</font>
+                        </a>
+                    </p>
+                    <p>
+                        <a id="boton3" class="oculto" href="/formulario.html">
+                            <font color="white">Volver a jugar</font>
+                        </a>
+                    </p>
+
+                </fieldset>
+            </form>
+        </article>
+    </section>
+    <footer>Creado por Facundo Perez Barrios</footer>
+    <script src="/javafinal.js"></script>
+</body>
+
+</html>
